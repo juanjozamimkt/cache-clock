@@ -1,0 +1,13 @@
+{
+  "name": "adsbroder-cache-clock",
+  "owner": { "name": "Juan (AdsBroder)" },
+  "description": "Cache Clock, un mod para Claude Code en español",
+  "plugins": [
+    {
+      "name": "cache-clock",
+      "source": "./plugins/cache-clock",
+      "description": "Muestra cuánto falta para que se enfríe el caché de tu chat y lo mantiene caliente solo, hasta 12 horas desde la última respuesta",
+      "version": "0.9.4"
+    }
+  ]
+}

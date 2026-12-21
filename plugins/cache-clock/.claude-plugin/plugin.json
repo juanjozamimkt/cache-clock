@@ -1,0 +1,10 @@
+{
+  "name": "cache-clock",
+  "version": "0.9.4",
+  "description": "Cache Clock en español: cuenta cuánto le falta al caché del chat para enfriarse, mantiene caliente solo el caché de 1 hora de los chats grandes hasta 12 horas desde tu último mensaje (20 chats como máximo), con botones Ahorro y Log & reset, que actualiza el HANDOFF, limpia el chat y arranca uno nuevo que lo lee, y una guía con /cacheclock help",
+  "author": {
+    "name": "Juan (AdsBroder)",
+    "url": "https://adsbroder.com"
+  },
+  "types": "./types/index.d.ts"
+}
